@@ -1,0 +1,172 @@
+                                                The UNIVARIATE Procedure
+                                                  Variable:  what_day
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                        2.928571    Sum Observations           82.000000
+Std Deviation               1.488936    Variance                    2.216931
+Skewness                   -0.014056    Kurtosis                   -1.464544
+Uncorrected SS            300.000000    Corrected SS               59.857143
+Coeff Variation            50.841726    Std Error Mean              0.281383
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.928571  Std Deviation  1.488936
+Median    3.000000  Variance       2.216931
+Mode      1.000000  Range          4.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 7.
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.500000
+50% Median  3.000000
+75% Q3      4.000000
+90%         5.000000
+95%         5.000000
+99%         5.000000
+100% Max    5.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         1  5.000000         2
+1.000000         5  5.000000        12
+1.000000         7  5.000000        20
+1.000000        10  5.000000        21
+1.000000        14  5.000000        23
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  10.40779    Pr > |t|    <.0001
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Ave_Speed
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                       28.367756    Sum Observations          794.297178
+Std Deviation              35.592455    Variance                 1266.822871
+Skewness                    2.193415    Kurtosis                    4.426085
+Uncorrected SS          56736.646318    Corrected SS            34204.217505
+Coeff Variation           125.467995    Std Error Mean              6.726342
+
+          Basic Statistical Measures           
+
+Location             Variability               
+--------  ---------  -------------  -----------
+Mean      28.367756  Std Deviation    35.592455
+Median    16.505696  Variance       1266.822871
+Mode              .  Range           145.575000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        2.025000
+1%            2.025000
+5%            2.620690
+10%           3.172414
+25% Q1        7.175412
+50% Median   16.505696
+75% Q3       26.804717
+90%          97.285714
+95%         105.600000
+99%         147.600000
+100% Max    147.600000
+
+          Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs       Value       Obs
+--------  --------  ----------  --------
+2.025000         2   40.628571        19
+2.620690        12   79.500000         5
+3.172414         9   97.285714        23
+4.027397        27  105.600000         4
+5.023256         1  147.600000         7
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.217412    Pr > |t|    0.0002
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  rain_or_not
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                        0.357143    Sum Observations           10.000000
+Std Deviation               0.487950    Variance                    0.238095
+Skewness                    0.630582    Kurtosis                   -1.731692
+Uncorrected SS             10.000000    Corrected SS                6.428571
+Coeff Variation           136.626010    Std Error Mean              0.092214
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.357143  Std Deviation  0.487950
+Median    0.000000  Variance       0.238095
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min       No Rain
+1%           No Rain
+5%           No Rain
+10%          No Rain
+25% Q1       No Rain
+50% Median   No Rain
+75% Q3          Rain
+90%             Rain
+95%             Rain
+99%             Rain
+100% Max        Rain
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+ No Rain         1      Rain        14
+ No Rain         2      Rain        20
+ No Rain         3      Rain        21
+ No Rain         4      Rain        24
+ No Rain         6      Rain        27
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.872983    Pr > |t|    0.0006
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+

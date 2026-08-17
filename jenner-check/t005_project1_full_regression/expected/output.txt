@@ -1,0 +1,246 @@
+                                                The UNIVARIATE Procedure
+                                                  Variable:  what_day
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                        2.928571    Sum Observations           82.000000
+Std Deviation               1.488936    Variance                    2.216931
+Skewness                   -0.014056    Kurtosis                   -1.464544
+Uncorrected SS            300.000000    Corrected SS               59.857143
+Coeff Variation            50.841726    Std Error Mean              0.281383
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.928571  Std Deviation  1.488936
+Median    3.000000  Variance       2.216931
+Mode      1.000000  Range          4.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 7.
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      1.000000
+1%          1.000000
+5%          1.000000
+10%         1.000000
+25% Q1      1.500000
+50% Median  3.000000
+75% Q3      4.000000
+90%         5.000000
+95%         5.000000
+99%         5.000000
+100% Max    5.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+1.000000         1  5.000000         2
+1.000000         5  5.000000        12
+1.000000         7  5.000000        20
+1.000000        10  5.000000        21
+1.000000        14  5.000000        23
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  10.40779    Pr > |t|    <.0001
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Ave_Speed
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                       28.367756    Sum Observations          794.297178
+Std Deviation              35.592455    Variance                 1266.822871
+Skewness                    2.193415    Kurtosis                    4.426085
+Uncorrected SS          56736.646318    Corrected SS            34204.217505
+Coeff Variation           125.467995    Std Error Mean              6.726342
+
+          Basic Statistical Measures           
+
+Location             Variability               
+--------  ---------  -------------  -----------
+Mean      28.367756  Std Deviation    35.592455
+Median    16.505696  Variance       1266.822871
+Mode              .  Range           145.575000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        2.025000
+1%            2.025000
+5%            2.620690
+10%           3.172414
+25% Q1        7.175412
+50% Median   16.505696
+75% Q3       26.804717
+90%          97.285714
+95%         105.600000
+99%         147.600000
+100% Max    147.600000
+
+          Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs       Value       Obs
+--------  --------  ----------  --------
+2.025000         2   40.628571        19
+2.620690        12   79.500000         5
+3.172414         9   97.285714        23
+4.027397        27  105.600000         4
+5.023256         1  147.600000         7
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.217412    Pr > |t|    0.0002
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  rain_or_not
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                        0.357143    Sum Observations           10.000000
+Std Deviation               0.487950    Variance                    0.238095
+Skewness                    0.630582    Kurtosis                   -1.731692
+Uncorrected SS             10.000000    Corrected SS                6.428571
+Coeff Variation           136.626010    Std Error Mean              0.092214
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.357143  Std Deviation  0.487950
+Median    0.000000  Variance       0.238095
+Mode      0.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min       No Rain
+1%           No Rain
+5%           No Rain
+10%          No Rain
+25% Q1       No Rain
+50% Median   No Rain
+75% Q3          Rain
+90%             Rain
+95%             Rain
+99%             Rain
+100% Max        Rain
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+ No Rain         1      Rain        14
+ No Rain         2      Rain        20
+ No Rain         3      Rain        21
+ No Rain         4      Rain        24
+ No Rain         6      Rain        27
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.872983    Pr > |t|    0.0006
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: Ave_Speed                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  16     17895.82166   1118.48885      0.75    0.7045
+Error                  11     16308.39584   1482.58144                    
+Corrected Total        27     34204.21750                                 
+
+Root MSE          38.50430    R-Square            0.5232
+Dependent Mean      28.36776    Adj R-Sq           -0.1703
+Coeff Var        135.73264
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1   14.95164        36.62604      0.41    0.6909
+t1                1  -37.79044        63.28218     -0.60    0.5625
+t2                1   54.50795        48.69459      1.12    0.2868
+t3                1   -6.82165        57.05387     -0.12    0.9070
+t4                1   16.44687        32.30435      0.51    0.6207
+t5                1   34.61703        32.82584      1.05    0.3142
+t6                0    0.00000                         .         .
+d2                1  -13.01346        27.81228     -0.47    0.6490
+d3                1    0.23123        50.69178      0.00    0.9964
+d4                1  -27.28468        31.52311     -0.87    0.4052
+d5                1  -42.68420        33.17148     -1.29    0.2246
+d7                1   48.81702        55.02854      0.89    0.3940
+d8                1   75.21356        44.56922      1.69    0.1196
+w1                1  -14.68283        28.63869     -0.51    0.6183
+w2                1  -22.27021        42.99089     -0.52    0.6147
+w3                1  -18.44481        25.38810     -0.73    0.4827
+w4                1  -19.61562        27.45677     -0.71    0.4899
+r                 1   20.93745        26.19206      0.80    0.4410
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: log2speed                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  16        43.28421      2.70526      1.15    0.4178
+Error                  11        25.94021      2.35820                    
+Corrected Total        27        69.22442                                 
+
+Root MSE           1.53564    R-Square            0.6253
+Dependent Mean       3.97111    Adj R-Sq            0.0802
+Coeff Var         38.67037
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   4.57764         1.46073      3.13    0.0095
+t1                1  -1.54360         2.52384     -0.61    0.5532
+t2                1   2.11028         1.94206      1.09    0.3004
+t3                1  -1.63882         2.27544     -0.72    0.4864
+t4                1  -0.44521         1.28837     -0.35    0.7362
+t5                1   1.30144         1.30917      0.99    0.3415
+t6                0   0.00000                         .         .
+d2                1  -1.19422         1.10922     -1.08    0.3047
+d3                1  -0.46728         2.02171     -0.23    0.8215
+d4                1  -1.16753         1.25722     -0.93    0.3730
+d5                1  -2.36875         1.32296     -1.79    0.1009
+d7                1   1.92978         2.19467      0.88    0.3980
+d8                1   1.73544         1.77753      0.98    0.3499
+w1                1  -0.63912         1.14218     -0.56    0.5870
+w2                1  -0.84372         1.71458     -0.49    0.6323
+w3                1  -0.72671         1.01254     -0.72    0.4879
+w4                1  -1.66867         1.09504     -1.52    0.1558
+r                 1   0.74162         1.04460      0.71    0.4925
+

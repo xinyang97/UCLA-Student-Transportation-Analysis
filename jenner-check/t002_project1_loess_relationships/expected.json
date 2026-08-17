@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T23:08:03.987764+00:00",
+  "_captured_run_id": "r_a18ffef501d948629209a781906df3e9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote d2 (28 rows, 34 columns).",
+    "NOTE: PROC SGPLOT data=d2"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
