@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_project1_loess_relationships",
+  "source_file": "Project1.sas",
+  "source_blob_sha": "db700b5439c0f110b7c4dad4f6365bbe17bbd068",
+  "source_commit": "2f08e561371b7ba9d21cff14325a06fcb930bc29",
+  "notes": "Same data prep as t001, then the 4 PROC SGPLOT LOESS scatter-smooth plots relating Ave_Speed/log2speed to rain, mode of transport, day of week, and departure-time interval."
+}

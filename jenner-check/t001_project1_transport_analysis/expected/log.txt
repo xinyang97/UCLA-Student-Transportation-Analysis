@@ -1,0 +1,62 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA a
+
+NOTE: Processing inline DATALINES (28 lines)
+
+NOTE: Read 28 rows from DATALINES.
+NOTE: Wrote a (28 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT d_time defined (8 ranges).
+NOTE: FORMAT rain defined (2 ranges).
+NOTE: DATA myset
+
+
+NOTE: Read 28 rows from a.
+NOTE: Wrote myset (28 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA myset
+
+
+NOTE: Read 28 rows from myset.
+NOTE: Wrote myset (28 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA d2
+
+
+NOTE: Read 28 rows from myset.
+NOTE: Wrote d2 (28 rows, 34 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA d2
+
+
+NOTE: Read 28 rows from d2.
+NOTE: Wrote d2 (28 rows, 34 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: PROC SGPLOT data=d2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC SGPLOT data=d2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC SGPLOT data=d2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+NOTE: PROC SGPLOT data=d2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg
+NOTE: PROC SGPLOT data=d2
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot4.svg

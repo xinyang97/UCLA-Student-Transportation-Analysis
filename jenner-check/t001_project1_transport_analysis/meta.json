@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_project1_transport_analysis",
+  "source_file": "Project1.sas",
+  "source_blob_sha": "db700b5439c0f110b7c4dad4f6365bbe17bbd068",
+  "source_commit": "2f08e561371b7ba9d21cff14325a06fcb930bc29",
+  "notes": "Data ingest (datalines), derived-variable computation (Ave_Speed, log2speed, trans_dum, departure_time_interval, rain_or_not, what_day), dummy-variable construction (d2-d8/t1-t6/w1-w4/r), PROC UNIVARIATE on what_day/Ave_Speed/rain_or_not, and the 5 PROC SGPLOT histograms of variable distributions. Synthetic 28-row commute dataset (mock data; real xlsx has student UID + ZIP -- individual-level, not used). Departure_Time supplied as plain minutes-since-midnight (matches the script's own threshold logic, e.g. <=420 for 'before 7AM'); the original :stimer8. informat is not a real SAS informat and was dropped as part of the substitution."
+}
